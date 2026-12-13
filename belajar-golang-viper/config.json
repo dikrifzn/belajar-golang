@@ -1,0 +1,15 @@
+{
+    "app" : {
+        "name" : "MyApp",
+        "version" : "1.0.0",
+        "author" : "Dikri Fauzan Amrulloh",
+        "description" : "This is a sample application configuration file."
+    },
+    "database" : {
+        "host" : "localhost",
+        "port" : 5432,
+        "username" : "dbuser",
+        "password" : "dbpassword",
+        "name" : "myapp_db"
+    }
+}

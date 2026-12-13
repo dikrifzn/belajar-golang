@@ -1,0 +1,7 @@
+app:
+  name: MyApplication
+  version: 1.0.0
+  author: John Doe
+  description: This is a sample application configuration file.
+authors: Dikri Fauzan Amrulloh
+version: 1.0.0
